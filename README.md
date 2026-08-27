@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi, I'm Puspendu 👋
 
-<!--
-**puspendudas01/puspendudas01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer interested in building practical applications and exploring backend development and cybersecurity enthusiast. I enjoy turning ideas into working projects and continuously learning new technologies.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Focus Areas
+Backend development & REST APIs
+Full-stack web development
+Database design & management
+AI / Machine Learning
+Computer Vision
+Cybersecurity & secure application development
+Software testing & automation
+🛠 Tech Stack
+Languages: Java, Python, C, JavaScript
+Backend: Spring Boot, REST APIs
+Frontend: HTML, CSS, JavaScript, React, Next.js
+Databases: PostgreSQL, MySQL
+AI / ML: Python, OpenCV, Machine Learning
+Testing: Selenium
+Tools: Git, GitHub, Maven, Postman, Linux, Docker
+🌱 Currently Learning
+Advanced Java & Spring Boot
+Backend architecture and system design
+Database optimization
+Cybersecurity fundamentals
+AI / Machine Learning
+Software testing and automation
+Connect With Me
+💼 LinkedIn: Connect with me on LinkedIn
+💻 LeetCode: Visit my LeetCode profile
+📧 Email: YOUR_EMAIL
