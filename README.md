@@ -1,5 +1,4 @@
 ## Hi there, I'm Puspendu👋
-<h1 align="center">Hi 👋, </h1>
 <h3 align="center">I'm a software developer interested in building practical applications and exploring backend development and cybersecurity enthusiast. I enjoy turning ideas into working projects and continuously learning new technologies.</h3>
 
 - 🌱 I’m currently learning **Advanced Java & Spring Boot Backend architecture and system design Database optimization Cybersecurity fundamentals AI / Machine Learning Software testing and automation**
