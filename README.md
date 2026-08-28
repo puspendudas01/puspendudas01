@@ -1,6 +1,6 @@
 # Hi, I'm Puspendu 👋
 
-I'm a software developer interested in building practical applications and exploring backend development, cybersecurity, and AI/ML. I enjoy turning ideas into working projects and continuously learning new technologies.
+I'm a software developer interested in building practical applications and exploring backend development and cybersecurity enthusiast. I enjoy turning ideas into working projects and continuously learning new technologies.
 
 ---
 
